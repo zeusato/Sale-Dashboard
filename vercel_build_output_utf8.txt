@@ -1,0 +1,108 @@
+﻿node.exe : Vercel CLI 50.22.1
+At C:\Program Files\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Vercel CLI 50.22.1:S 
+   tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+> [debug] [2026-02-24T11:23:41.662Z] Agent/TTY/nonInteractive: 
+isAgent=false agentName=none stdin.isTTY=true 
+--non-interactive=false => nonInteractive=false
+> [debug] [2026-02-24T11:23:41.663Z] user supplied known 
+subcommand: "build"
+WARN! Build not running on Vercel. System environment variables 
+will not be available.
+> [debug] [2026-02-24T11:23:41.728Z] Loaded environment variables 
+from "D:\Quyetnm\Dev\sales-dashboard\.vercel\.env.preview.local"
+> [debug] [2026-02-24T11:23:41.744Z] Locating files 
+D:\Quyetnm\Dev\sales-dashboard
+> [debug] [2026-02-24T11:23:41.745Z] Ignoring 
+D:\Quyetnm\Dev\sales-dashboard\.env.local
+> [debug] [2026-02-24T11:23:41.745Z] Ignoring 
+D:\Quyetnm\Dev\sales-dashboard\.git
+> [debug] [2026-02-24T11:23:41.746Z] Ignoring 
+D:\Quyetnm\Dev\sales-dashboard\.gitignore
+> [debug] [2026-02-24T11:23:41.746Z] Ignoring 
+D:\Quyetnm\Dev\sales-dashboard\.next
+> [debug] [2026-02-24T11:23:41.746Z] Ignoring 
+D:\Quyetnm\Dev\sales-dashboard\.vercel
+> [debug] [2026-02-24T11:23:41.746Z] Ignoring 
+D:\Quyetnm\Dev\sales-dashboard\node_modules
+> [debug] [2026-02-24T11:23:41.748Z] Locating files 
+D:\Quyetnm\Dev\sales-dashboard [4ms]
+> [debug] [2026-02-24T11:23:41.808Z] Imported Builder 
+"@vercel/next" from "C:\Users\zeusa\AppData\Local\npm-cache\_npx\6
+9f9afb961c37556\node_modules\@vercel\next"
+> [debug] [2026-02-24T11:23:41.808Z] Resolved builders: 
+"@vercel/next => 4.15.31"
+> [debug] [2026-02-24T11:23:41.812Z] Setting env 
+VERCEL_PROJECT_SETTINGS_NODE_VERSION to "24.x"
+> [debug] [2026-02-24T11:23:41.813Z] Building entrypoint 
+"package.json" with "@vercel/next"
+WARNING: You should not upload the `.next` directory.
+Installing dependencies...
+
+up to date in 792ms
+
+239 packages are looking for funding
+  run `npm fund` for details
+Detected Next.js version: 16.1.6
+Running "npm run build"
+
+> sales-dashboard@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 2.9s
+  Skipping validation of types
+  Collecting page data using 19 workers ...
+  Generating static pages using 19 workers (0/8) ...
+  Generating static pages using 19 workers (2/8) 
+  Generating static pages using 19 workers (4/8) 
+  Generating static pages using 19 workers (6/8) 
+Γ£ô Generating static pages using 19 workers (8/8) in 2.6s
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ ╞Æ /auth/callback
+Γö£ Γùï /data
+Γö£ ╞Æ /employees
+Γö£ Γùï /login
+Γöö Γùï /sales
+
+
+╞Æ Proxy (Middleware)
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+
+Tracing initial Next.js server files due to missing build trace: 4.994s
+Traced Next.js server files in: 5.388s
+Tracing entries due to missing build traces:
+[
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/(dashboard)/data/page.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/(dashboard)/employees/page.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/(dashboard)/page.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/(dashboard)/sales/page.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/_global-error/page.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/_not-found/page.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/login/page.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/auth/callback/route.js",
+  "D:/Quyetnm/Dev/sales-dashboard/.next/server/app/favicon.ico/route.js"
+]: 16.442ms
+Created all serverless functions in: 34.366ms
+Collected static files (public/, static/, .next/static): 2.297ms
+Error: EPERM: operation not permitted, symlink 'employees.func' 
+-> 'D:\Quyetnm\Dev\sales-dashboard\.vercel\output\functions\employ
+ees.rsc.func'
+> [debug] [2026-02-24T11:23:56.384Z] Vercel CLI 50.22.1
+
+> [debug] [2026-02-24T11:23:57.195Z] Telemetry event tracked
+> [debug] [2026-02-24T11:23:57.207Z] Telemetry subprocess exited 
+with code 0
